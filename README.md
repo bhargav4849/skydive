@@ -6,10 +6,10 @@
 
 **Control your desktop with your voice.** Ask Bhargav to open an app, type a note or scroll through a page while you keep your hands free. Works in English, Hindi and Hinglish.
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Windows-Setup.exe)
-[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Mac-AppleSilicon.dmg)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/bhargav4263/skydive/releases/latest/download/Bhargav-Windows-Setup.exe)
+[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/bhargav4263/kydive/releases/latest/download/Bhargav-Mac-AppleSilicon.dmg)
 
-<img src="media/home.png" width="900" alt="Bhargav home screen in the Doomsday theme" />
+
 
 </div>
 
@@ -17,11 +17,11 @@
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| **Windows 10/11** (64-bit) | [Bhargav-Windows-Setup.exe](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Windows-Setup.exe) | Installer. Adds Bhargav to the Start menu. |
-| **Windows** (portable) | [Bhargav-Windows-Portable.zip](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Windows-Portable.zip) | Unzip anywhere and run `Bhargav.exe`. No install. |
-| **macOS** (Apple silicon) | [Bhargav-Mac-AppleSilicon.dmg](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Mac-AppleSilicon.dmg) | Open the disk image and drag Bhargav to Applications. |
+| **Windows 10/11** (64-bit) | [Bhargav-Windows-Setup.exe](https://github.com/bhargav4263/skydive/releases/latest/download/Bhargav-Windows-Setup.exe) | Installer. Adds Bhargav to the Start menu. |
+| **Windows** (portable) | [Bhargav-Windows-Portable.zip](https://github.com/bhargav4263/skydive/releases/latest/download/Bhargav-Windows-Portable.zip) | Unzip anywhere and run `Bhargav.exe`. No install. |
+| **macOS** (Apple silicon) | [Bhargav-Mac-AppleSilicon.dmg](https://github.com/bhargav4263/bhargav_skydive/releases/latest/download/Bhargav-Mac-AppleSilicon.dmg) | Open the disk image and drag Bhargav to Applications. |
 
-All versions are on the [Releases page](https://github.com/Bhargav916/bhargav_skydive/releases). The update icon at the top turns yellow when a new version is available.
+All versions are on the [Releases page](https://github.com/bhargav4263/skydive/releases). The update icon at the top turns yellow when a new version is available.
 
 **First launch:** the Windows build is unsigned and the Mac build is not notarized. Voice and desktop control need Microphone, Screen Recording and Accessibility permissions.
 
@@ -75,7 +75,7 @@ You need [Node.js 22.13+](https://nodejs.org) and Git.
 
 ```bash
 git clone https://github.com/Bhargav916/bhargav_skydive.git
-cd bhargav_skydive
+cd skydive
 npm ci
 npm start            # run Bhargav in development
 npm test             # run the tests
