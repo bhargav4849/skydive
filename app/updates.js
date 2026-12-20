@@ -53,7 +53,7 @@ function findUpdate(releases, current, platform, arch) {
       ],
     }[platform];
     if (!target) continue;
-    const prefix = "Syam-" + version + "-";
+    const prefix = "Bhargav-" + version + "-";
     const file = prefix + target[0];
     const manual =
       platform === "linux"
@@ -193,7 +193,7 @@ class Updates {
     const response = await this.request(catalog, {
       headers: {
         Accept: "application/vnd.github+json",
-        "User-Agent": "Syam-update-check",
+        "User-Agent": "Bhargav-update-check",
       },
       redirect: "error",
       signal: AbortSignal.timeout(12000),

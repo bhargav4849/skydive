@@ -36,7 +36,7 @@ const assistantName = () => {
   try {
     const saved = assistantNames.clean(
       fs.readFileSync(
-        path.join(app.getPath("userData"), "syam-name.txt"),
+        path.join(app.getPath("userData"), "bhargav-name.txt"),
         "utf8",
       ),
     );
@@ -138,8 +138,8 @@ const {
 const { language, translate } = require("./i18n");
 let locale = "en";
 const tr = (text, values) =>
-  translate(locale, text, values).replaceAll("Opensky", "Syam");
-const syam = require("./syam");
+  translate(locale, text, values).replaceAll("Opensky", "Bhargav");
+const bhargav = require("./bhargav");
 let hub;
 let visibility;
 const provider = () =>
@@ -409,7 +409,7 @@ const guard = new Guard({
   reviewMode,
   patchMatches: comparePatch,
 });
-// Syam is hands-free unless someone chose to review actions in Settings.
+// Bhargav is hands-free unless someone chose to review actions in Settings.
 function reviewMode() {
   return config.reviewMode || "never";
 }
@@ -527,8 +527,8 @@ updates.downloaded = () => metrics.send("update_downloaded");
 updates.announce = (version) => {
   if (!Notification.isSupported()) return;
   const notice = new Notification({
-    title: "Syam " + version + " is available",
-    body: "Open Syam to review the update.",
+    title: "Bhargav " + version + " is available",
+    body: "Open Bhargav to review the update.",
   });
   notice.on("click", () => hub?.show());
   notice.show();
@@ -1104,7 +1104,7 @@ function stop(message = "") {
   // The dashboard plays the closing chime and listens for the wake word.
   if (listened) hub?.notify("ended", "Voice session ended");
   visibility?.restore();
-  presence?.setToolTip("Syam");
+  presence?.setToolTip("Bhargav");
   globalShortcut.unregister("Escape");
   ui("reset");
   if (message) problem(message);
@@ -1122,7 +1122,7 @@ function finish(message, kind = "done") {
   }
   guard.reset(numbers.active);
   visibility?.restore();
-  presence?.setToolTip(voice ? listeningTip() : "Syam");
+  presence?.setToolTip(voice ? listeningTip() : "Bhargav");
   disarm();
   busy = false;
   end(kind, message);
@@ -1269,7 +1269,7 @@ function mark(s) {
 async function openProgram(name) {
   if (process.platform === "win32" && name === "chrome") {
     await new Promise((ok, fail) => {
-      const child = require("node:child_process").spawn(syam.chrome(), [], {
+      const child = require("node:child_process").spawn(bhargav.chrome(), [], {
         detached: true,
         stdio: "ignore",
       });
@@ -1530,7 +1530,7 @@ async function execute(steps, localOnly, resolveStep) {
         let directory;
         if (s.text === "choose") {
           const picked = await dialog.showOpenDialog({
-            title: "Where should Syam save the screenshot?",
+            title: "Where should Bhargav save the screenshot?",
             properties: ["openDirectory", "createDirectory"],
           });
           if (picked.canceled || !picked.filePaths[0])
@@ -1541,7 +1541,7 @@ async function execute(steps, localOnly, resolveStep) {
         const file = await taskFiles.save(image, s.text, signal, directory);
         result =
           "Screenshot saved in " +
-          (directory ? "chosen folder" : s.text || "Pictures/Syam") +
+          (directory ? "chosen folder" : s.text || "Pictures/Bhargav") +
           ": " +
           file;
         hub?.notify("step", result);
@@ -1556,7 +1556,7 @@ async function execute(steps, localOnly, resolveStep) {
           s.text,
           async () => {
             const picked = await dialog.showOpenDialog({
-              title: "Choose a file for Syam",
+              title: "Choose a file for Bhargav",
               properties: ["openFile"],
             });
             return picked.canceled ? null : picked.filePaths[0];
@@ -1588,7 +1588,7 @@ async function execute(steps, localOnly, resolveStep) {
         if (reviewMode() !== "never") {
           const { response } = await dialog.showMessageBox({
             type: "question",
-            title: "Syam",
+            title: "Bhargav",
             message: "Attach this file to the current browser page?",
             detail:
               file +
@@ -2438,7 +2438,7 @@ async function run(input) {
   acted = false;
   changedStreak = 0;
   const command = numberCommand(
-    syam.translateCommand(input),
+    bhargav.translateCommand(input),
     numbers.active,
     config.language,
   );
@@ -2764,7 +2764,7 @@ else
       barReady = true;
       if (startedAtLogin && waylandOnly) return;
       if (!waylandOnly) {
-        hub = syam.start({
+        hub = bhargav.start({
           hidden: startedAtLogin,
           taskSetting: async (op, value, win) => {
             if (op === "routine" && typeof value === "boolean")
@@ -2777,7 +2777,7 @@ else
             if (op === "chooseFile") {
               taskFiles.current = null;
               const selection = await dialog.showOpenDialog(win, {
-                title: "Choose a file for Syam",
+                title: "Choose a file for Bhargav",
                 properties: ["openFile"],
               });
               if (!selection.canceled && !busy && !voice)

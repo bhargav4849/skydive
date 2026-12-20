@@ -1,6 +1,6 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { search, translateCommand } = require("../app/syam-commands");
+const { search, translateCommand } = require("../app/bhargav-commands");
 const { local } = require("../app/commands");
 test("Google Chrome commands avoid web search", () => {
   for (const command of ["Google Chrome band kar de", "Google Chrome kholo"])
@@ -32,7 +32,7 @@ test("Hinglish and Hindi shortcuts", () => {
   for (const [phrase, action, text] of [
     ["Notepad kholo", "open", "notepad"],
     ["Chrome kholo", "open", "chrome"],
-    ["Syam, likho Hello", "type", "Hello"],
+    ["Bhargav, likho Hello", "type", "Hello"],
     ["लिखो नमस्ते", "type", "नमस्ते"],
     ["agla tab", "press", "ctrl+tab"],
   ]) {

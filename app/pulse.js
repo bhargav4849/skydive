@@ -4,20 +4,20 @@ const looks = {
   voice: ["listen", "Listening"],
   heard: ["listen", "Heard"],
   missed: ["warn", "Didn’t catch that"],
-  wake: ["listen", "Hey Syam"],
+  wake: ["listen", "Hey Bhargav"],
   step: ["work", "Working"],
   busy: ["work", "Working"],
   done: ["done", "Done"],
-  reply: ["done", "Syam"],
+  reply: ["done", "Bhargav"],
   review: ["warn", "Needs you"],
-  notice: ["warn", "Syam"],
+  notice: ["warn", "Bhargav"],
   paused: ["warn", "Paused"],
   error: ["error", "Something went wrong"],
 };
 window.readPulse((event) => {
   const card = $("card");
   if (!event) return card.classList.remove("shown");
-  const [tone, title] = looks[event.kind] || ["", "Syam"];
+  const [tone, title] = looks[event.kind] || ["", "Bhargav"];
   card.className = tone;
   $("title").textContent = title;
   $("event").textContent = event.text || "";
@@ -27,7 +27,7 @@ window.readPulse((event) => {
 });
 
 // A soft two-note chime, synthesized here so no file is needed: rising when
-// Syam starts listening, falling when it stops. Quiet, short and rounded,
+// Bhargav starts listening, falling when it stops. Quiet, short and rounded,
 // like a smart speaker's acknowledgement.
 let audio;
 function chime(kind) {

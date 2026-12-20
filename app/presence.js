@@ -47,7 +47,7 @@ function entries({ tr, busy, listening, fix, keys, updates, settings }) {
 class Presence {
   constructor({ state, choose, open, tr }) {
     Object.assign(this, { state, choose, open, tr });
-    this.tip = "Syam";
+    this.tip = "Bhargav";
     ipcMain.on("menu:size", (event, height) => {
       if (event.sender !== this.menu?.webContents) return;
       if (Number.isFinite(height)) this.place(Math.ceil(height));
@@ -89,7 +89,7 @@ class Presence {
   }
   createTray() {
     const image = nativeImage
-      .createFromPath(path.join(__dirname, "../assets/syam.png"))
+      .createFromPath(path.join(__dirname, "../assets/bhargav.png"))
       .resize({ width: 18, height: 18 });
     this.tray = new Tray(image);
     this.tray.setToolTip(this.tip);
@@ -117,8 +117,8 @@ class Presence {
       transparent: true,
       resizable: true,
       show: false,
-      title: "Syam",
-      icon: path.join(__dirname, "../assets/syam.png"),
+      title: "Bhargav",
+      icon: path.join(__dirname, "../assets/bhargav.png"),
       webPreferences: { sandbox: true, contextIsolation: true },
     }));
     anchor.setOpacity(0);

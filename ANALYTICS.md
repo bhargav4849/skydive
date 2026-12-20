@@ -1,6 +1,6 @@
-# Syam desktop measurement
+# Bhargav desktop measurement
 
-Syam uses a GA4 Web stream with a Google tag in a dedicated Electron session. The static page at `https://syam.invalid/` is served in memory. It is not a public site. Page views and advertising features are disabled in the tag configuration. Keep Enhanced Measurement off for this stream. The GitHub repository page does not run the tag.
+Bhargav uses a GA4 Web stream with a Google tag in a dedicated Electron session. The static page at `https://bhargav.invalid/` is served in memory. It is not a public site. Page views and advertising features are disabled in the tag configuration. Keep Enhanced Measurement off for this stream. The GitHub repository page does not run the tag.
 
 ## Reading reports
 

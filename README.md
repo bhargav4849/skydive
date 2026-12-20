@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="assets/icon.svg" width="96" alt="Syam logo" />
+<img src="assets/icon.svg" width="96" alt="Bhargav logo" />
 
-# Syam
+# Bhargav
 
-**Control your desktop with your voice.** Ask Syam to open an app, type a note or scroll through a page while you keep your hands free. Works in English, Hindi and Hinglish.
+**Control your desktop with your voice.** Ask Bhargav to open an app, type a note or scroll through a page while you keep your hands free. Works in English, Hindi and Hinglish.
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Windows-Setup.exe)
-[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Mac-AppleSilicon.dmg)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Windows-Setup.exe)
+[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Mac-AppleSilicon.dmg)
 
-<img src="media/home.png" width="900" alt="Syam home screen in the Doomsday theme" />
+<img src="media/home.png" width="900" alt="Bhargav home screen in the Doomsday theme" />
 
 </div>
 
@@ -17,30 +17,30 @@
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| **Windows 10/11** (64-bit) | [Syam-Windows-Setup.exe](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Windows-Setup.exe) | Installer. Adds Syam to the Start menu. |
-| **Windows** (portable) | [Syam-Windows-Portable.zip](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Windows-Portable.zip) | Unzip anywhere and run `Syam.exe`. No install. |
-| **macOS** (Apple silicon) | [Syam-Mac-AppleSilicon.dmg](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Mac-AppleSilicon.dmg) | Open the disk image and drag Syam to Applications. |
+| **Windows 10/11** (64-bit) | [Bhargav-Windows-Setup.exe](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Windows-Setup.exe) | Installer. Adds Bhargav to the Start menu. |
+| **Windows** (portable) | [Bhargav-Windows-Portable.zip](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Windows-Portable.zip) | Unzip anywhere and run `Bhargav.exe`. No install. |
+| **macOS** (Apple silicon) | [Bhargav-Mac-AppleSilicon.dmg](https://github.com/Bhargav916/bhargav_skydive/releases/latest/download/Bhargav-Mac-AppleSilicon.dmg) | Open the disk image and drag Bhargav to Applications. |
 
-All versions are on the [Releases page](https://github.com/Syam916/syam_skydive/releases). The update icon at the top turns yellow when a new version is available.
+All versions are on the [Releases page](https://github.com/Bhargav916/bhargav_skydive/releases). The update icon at the top turns yellow when a new version is available.
 
 **First launch:** the Windows build is unsigned and the Mac build is not notarized. Voice and desktop control need Microphone, Screen Recording and Accessibility permissions.
 
-## What Syam can do
+## What Bhargav can do
 
-- 🎙️ **Hands-free voice.** Say **"Hey Syam"**, **"Hello Syam"** or **"Okay Syam"**. A soft chime tells you it's listening.
+- 🎙️ **Hands-free voice.** Say **"Hey Bhargav"**, **"Hello Bhargav"** or **"Okay Bhargav"**. A soft chime tells you it's listening.
 - 🌐 **Multilingual.** English, Hindi and Hinglish, with replies in the language you pick under Settings → Language.
-- 👀 **Sees your screen.** Syam finds the right button, link or search box by name.
-- 🖱️ **Clicks like a human.** If a click misses or the page changes, Syam looks again and tries another way.
-- 🙌 **Hands-free by default.** Syam acts without asking for approval. Press **Esc** or **Stop** to interrupt. To review actions first, use **Connections → Approvals**.
+- 👀 **Sees your screen.** Bhargav finds the right button, link or search box by name.
+- 🖱️ **Clicks like a human.** If a click misses or the page changes, Bhargav looks again and tries another way.
+- 🙌 **Hands-free by default.** Bhargav acts without asking for approval. Press **Esc** or **Stop** to interrupt. To review actions first, use **Connections → Approvals**.
 - 🧩 **Floating bar.** Press **Ctrl + Space** (Windows) to type a command from anywhere.
 - 🎨 **Doomsday theme.** A dark, green-lit look with your own assistant name. Change it under **Voice → Assistant name**.
 
 ## Getting started
 
-1. **Install** Syam and open it.
-2. **Connect an AI.** Go to **Connections → Add API key**. Syam works best with **Gemini Live** (get a key from [Google AI Studio](https://aistudio.google.com/apikey)). OpenAI, OpenRouter and other providers work too.
-3. **Turn on "Hey Syam"** (Windows). Open **Voice** and click **Enable "Hey Syam"**.
-4. **Talk.** Say *"Hey Syam"*, wait for the chime, then for example:
+1. **Install** Bhargav and open it.
+2. **Connect an AI.** Go to **Connections → Add API key**. Bhargav works best with **Gemini Live** (get a key from [Google AI Studio](https://aistudio.google.com/apikey)). OpenAI, OpenRouter and other providers work too.
+3. **Turn on "Hey Bhargav"** (Windows). Open **Voice** and click **Enable "Hey Bhargav"**.
+4. **Talk.** Say *"Hey Bhargav"*, wait for the chime, then for example:
    - *"Open YouTube and play Arijit Singh songs"*
    - *"Open Notepad and write: meeting tomorrow at 10"*
    - *"Scroll this page down"*
@@ -48,24 +48,24 @@ All versions are on the [Releases page](https://github.com/Syam916/syam_skydive/
 
 ## Desktop tasks
 
-Name a window for follow-up commands, such as *"Snap Chrome to the left"*, *"Minimize Chrome"* or *"Close Chrome"*. With several windows open, Syam uses the active one. Closing a window respects its save prompts.
+Name a window for follow-up commands, such as *"Snap Chrome to the left"*, *"Minimize Chrome"* or *"Close Chrome"*. With several windows open, Bhargav uses the active one. Closing a window respects its save prompts.
 
-Say *"Show desktop"* or *"Press Windows D"* to show the desktop. Say *"Take a screenshot"* to save a PNG in **Pictures/Syam**, or *"Save the screenshot to the Desktop"* to pick another place. **Connections → Choose file** selects an existing file for Syam to use. It is remembered until you clear it or quit.
+Say *"Show desktop"* or *"Press Windows D"* to show the desktop. Say *"Take a screenshot"* to save a PNG in **Pictures/Bhargav**, or *"Save the screenshot to the Desktop"* to pick another place. **Connections → Choose file** selects an existing file for Bhargav to use. It is remembered until you clear it or quit.
 
-For email attachments, sign in to Gmail in your browser first and give the full recipient address, subject and message. In hands-free mode Syam sends as soon as you ask. On Mac, or with a custom file picker, select the file yourself.
+For email attachments, sign in to Gmail in your browser first and give the full recipient address, subject and message. In hands-free mode Bhargav sends as soon as you ask. On Mac, or with a custom file picker, select the file yourself.
 
 ## Screenshots
 
 | Voice | Connections |
 | --- | --- |
-| <img src="media/voice.png" alt="Voice settings with Hey Syam" /> | <img src="media/connections.png" alt="Connections and approvals" /> |
+| <img src="media/voice.png" alt="Voice settings with Hey Bhargav" /> | <img src="media/connections.png" alt="Connections and approvals" /> |
 
 ## Privacy and safety
 
 - **Your API key stays on your computer.** It is encrypted with your operating system's secure storage and sent only to the AI provider you chose.
 - **Screen and voice** go only to your chosen AI provider, and only while a session is running. Close sensitive windows first.
-- **"Hey Syam"** is recognized locally by Windows speech recognition. No audio leaves your computer until you wake Syam.
-- **Hands-free acts without asking.** Syam can misread a request or click the wrong control, including Send, uploads and purchases. Keep the screen in view and press **Esc** to stop.
+- **"Hey Bhargav"** is recognized locally by Windows speech recognition. No audio leaves your computer until you wake Bhargav.
+- **Hands-free acts without asking.** Bhargav can misread a request or click the wrong control, including Send, uploads and purchases. Keep the screen in view and press **Esc** to stop.
 - **Usage analytics** are off by default. To opt in or out, open **Activity → Share usage with Google Analytics**. Your commands, keys, screenshots and recordings are never sent. See [ANALYTICS.md](ANALYTICS.md).
 - Live AI providers charge for usage. Check your provider's pricing.
 
@@ -74,10 +74,10 @@ For email attachments, sign in to Gmail in your browser first and give the full 
 You need [Node.js 22.13+](https://nodejs.org) and Git.
 
 ```bash
-git clone https://github.com/Syam916/syam_skydive.git
-cd syam_skydive
+git clone https://github.com/Bhargav916/bhargav_skydive.git
+cd bhargav_skydive
 npm ci
-npm start            # run Syam in development
+npm start            # run Bhargav in development
 npm test             # run the tests
 npx electron-builder --win   # build the Windows installer into dist/
 ```
@@ -88,6 +88,6 @@ Mac builds must be made on a Mac (`npx electron-builder --mac`). Releases are bu
 
 <div align="center">
 
-Made with ❤️ by **Syam** · Released under the [MIT License](LICENSE).
+Made with ❤️ by **Bhargav** · Released under the [MIT License](LICENSE).
 
 </div>

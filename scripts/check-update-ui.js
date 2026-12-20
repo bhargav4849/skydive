@@ -4,7 +4,7 @@ const path = require("node:path"),
   assert = require("node:assert/strict");
 app.setPath(
   "userData",
-  fs.mkdtempSync(path.join(require("node:os").tmpdir(), "syam-update-")),
+  fs.mkdtempSync(path.join(require("node:os").tmpdir(), "bhargav-update-")),
 );
 setTimeout(() => app.exit(2), 15000).unref();
 app
@@ -15,7 +15,7 @@ app
       width: 920,
       height: 600,
       webPreferences: {
-        preload: path.resolve("app/syam-preload.js"),
+        preload: path.resolve("app/bhargav-preload.js"),
         sandbox: true,
         contextIsolation: true,
       },
@@ -32,7 +32,7 @@ app
       update: { phase: "idle" },
     };
     const calls = [];
-    ipcMain.handle("syam:action", (_, op, data) => {
+    ipcMain.handle("bhargav:action", (_, op, data) => {
       calls.push([op, data]);
       if (op === "analytics") d.analyticsEnabled = data;
       if (op === "routine") d.review = data ? "never" : "all";
@@ -43,7 +43,7 @@ app
         d.update = { phase: "downloading", percent: 45, version: data };
       return d;
     });
-    await w.loadFile(path.resolve("app/syam.html"));
+    await w.loadFile(path.resolve("app/bhargav.html"));
     const run = (s) => w.webContents.executeJavaScript(s);
     for (const label of [
       "Check for updates",

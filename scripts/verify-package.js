@@ -72,8 +72,8 @@ module.exports = async ({
       );
     return;
   }
-  // Syam ships without the bundled whisper and llama servers: voice goes
-  // straight to the live AI, and Windows speech handles Hey Syam.
+  // Bhargav ships without the bundled whisper and llama servers: voice goes
+  // straight to the live AI, and Windows speech handles Hey Bhargav.
   const name = "koffi-" + electronPlatformName + "-" + cpu;
   if (
     !existsSync(

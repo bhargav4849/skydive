@@ -1,4 +1,4 @@
-param([string]$Wake='hey syam,hi syam,hello syam,okay syam,ok syam', [switch]$TestAudio)
+param([string]$Wake='hey bhargav,hi bhargav,hello bhargav,okay bhargav,ok bhargav', [switch]$TestAudio)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Speech
 $culture=[Globalization.CultureInfo]::GetCultureInfo('en-US')
