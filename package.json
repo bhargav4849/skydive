@@ -44,8 +44,8 @@
     "npmRebuild": false,
     "publish": {
       "provider": "github",
-      "owner": "Bhargav916",
-      "repo": "bhargav_skydive",
+      "owner": "bhargav4849",
+      "repo": "skydive",
       "releaseType": "release"
     },
     "mac": {
@@ -148,11 +148,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Bhargav916/bhargav_skydive.git"
+    "url": "git+https://github.com/bhargav4849/skydive.git"
   },
-  "homepage": "https://github.com/Bhargav916/bhargav_skydive",
+  "homepage": "https://github.com/bhargav4849/skydive",
   "bugs": {
-    "url": "https://github.com/Bhargav916/bhargav_skydive/issues"
+    "url": "https://github.com/bhargav4849/skydive/issues"
   },
   "engines": {
     "node": ">=22.13.0"
